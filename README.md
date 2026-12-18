@@ -12,9 +12,9 @@ From my brief testing this blocks both play store and sideloaded APKs (idk which
 
 Tested on a Galaxy A17 5G. *If you have a dad like mine then you should set it to a pin that you'll remember but he won't.*
 
-Future plans are to basically make it like reverse parental controls but for old non-tech savvy parents. That's if I have to ever touch his phone again.
+Future plans are to basically make it like reverse parental controls but for old non-tech savvy parents. That's if I have to reset his phone again.
 
-The rest is what Claude Opus 5.5 xhigh Ultracode wrote. Because honestly i cba. dad doesnt seem to ever learn :(
+The rest is what Claude Opus 5.5 xhigh Ultracode wrote. Because honestly i cba.
 
 bye reader!
 
