@@ -2,7 +2,7 @@
 
 
 So the story is Metro (T-Mobile) promotes & installs a bunch of absolute junk bloatware, spam, and malware apps. When they aren't installed, they're trying to make it easy for old folks to accidentally fuck up their phone with all this bloatware.
-This is an app to both attempt to stop that incredibly shady process, and 
+This is an app to both attempt to stop that incredibly shady process, and also keep my dad from installing junk lol
 
 > [!CAUTION] 
 > This is like heavy vibeslop lol.
