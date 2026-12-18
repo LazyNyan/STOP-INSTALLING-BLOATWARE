@@ -1,17 +1,12 @@
 # STOP-INSTALLING-BLOATWARE
 
-## My dad won't stop installing & letting his carrier (Metro T-Mobile) install junk bloatware, spam, and malware apps on every phone he touches.
+
+So the story is Metro (T-Mobile) promotes & installs a bunch of absolute junk bloatware, spam, and malware apps. When they aren't installed, they're trying to make it easy for old folks to accidentally fuck up their phone with all this bloatware.
+This is an app to both attempt to stop that incredibly shady process, and 
 
 > [!CAUTION] 
-> All of you who despise the very sight of an AI agent touching anything should shield your eyes and turn the other way.
->
-> Also go away paige. I dont know how you would get here but go away.
-
-I had maybe an hour to do this before having to give the phone back, so this is a fully slopped accessibility service that blocks newly installed apps until they're approved with a PIN. Built for a Samsung phone where the carrier (Metro by T-Mobile) silently pushes junk apps.
-
-
-
-Disclaimer for the third time in case you cant read: this is fully slopped with absolutely no human involvement except this readme that i'm writing right now.
+> This is like heavy vibeslop lol.
+> I had maybe an hour to do this before having to give the phone back, so this is a fully slopped accessibility service that blocks newly installed apps until they're approved with a PIN. Built for a Samsung phone where the carrier (Metro by T-Mobile) silently pushes junk apps.
 
 From my brief testing this blocks both play store and sideloaded APKs (idk which one he was doing to get that much shit on his phone) and shows an overlay that will encourage him to uninstall the app but it'll let him keep it if he really wants it (hopefully hes not brain damaged enough to do that tho, we'll see)
 
